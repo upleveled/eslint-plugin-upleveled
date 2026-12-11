@@ -25,14 +25,14 @@
     "@typescript-eslint/types": "catalog:",
     "@typescript-eslint/typescript-estree": "8.74.0",
     "@typescript-eslint/utils": "catalog:",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "eslint-config-upleveled": "10.0.4",
     "eslint-plugin-upleveled": "2.1.15",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "typescript": "6.0.3"
   },
   "peerDependencies": {
-    "eslint": "^10.15.0"
+    "eslint": "^10.16.0"
   },
   "devEngines": {
     "packageManager": {
