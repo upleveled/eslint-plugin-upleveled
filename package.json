@@ -23,7 +23,7 @@
     "@types/node": "26.6.12",
     "@typescript-eslint/rule-tester": "catalog:",
     "@typescript-eslint/types": "catalog:",
-    "@typescript-eslint/typescript-estree": "8.76.0",
+    "@typescript-eslint/typescript-estree": "8.77.0",
     "@typescript-eslint/utils": "catalog:",
     "eslint": "10.17.0",
     "eslint-config-upleveled": "10.0.4",
